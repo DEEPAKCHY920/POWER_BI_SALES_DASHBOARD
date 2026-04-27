@@ -1,114 +1,78 @@
-<h1 align="center">📊 Power BI Sales Dashboard</h1>
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=00C4FF&size=28&center=true&vCenter=true&width=700&lines=Interactive+Sales+Dashboard;Power+BI+Project;Data+Visualization+Expertise;Built+by+Deepak+Choudhury" />
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=deepakchy920&label=Profile%20Views&color=0e75b6&style=flat" />
-  <img src="https://img.shields.io/github/stars/YOUR-REPO?style=social" />
-  <img src="https://img.shields.io/github/forks/YOUR-REPO?style=social" />
-</p>
-
----
+# 📊 Power BI Sales Dashboard
 
 ## 🚀 Project Overview
-This project presents a **fully interactive Sales Dashboard built using Power BI**, designed to deliver actionable insights through clean visuals and KPI tracking.
+This project showcases an **interactive Sales Dashboard built using Power BI** to analyze business performance through key metrics and visual insights.
+
+It focuses on transforming raw data into meaningful information for better decision-making.
 
 ---
 
-## 🎥 Live Dashboard Preview (GIF)
+## 📊 Key Features
 
-<p align="center">
-  <img src="YOUR_GIF_LINK_HERE" width="800"/>
-</p>
-
----
-
-## 📸 Dashboard Snapshot
-
-<p align="center">
-  <img src="YOUR_IMAGE_LINK_HERE" width="850"/>
-</p>
+- Total Sales Analysis  
+- Profit & Profit Percentage Tracking  
+- Quantity Sold Insights  
+- Monthly Sales & Profit Trends  
+- Daily Sales Performance  
+- Product-wise Sales Breakdown  
+- Category-wise Distribution  
+- Payment Mode Analysis (Online vs Cash)  
+- Sales Type Analysis (Direct / Online / Wholesale)  
+- Interactive Filters (Year, Month, Sale Type)
 
 ---
 
 ## ⚡ Key Highlights
 
-💰 Total Sales: **367K**  
-📦 Quantity Sold: **132 Units**  
-📈 Profit: **34K**  
-📊 Profit Margin Analysis  
-
----
-
-## 📊 Dashboard Features
-
-✔️ Monthly Sales & Profit Trends  
-✔️ Daily Sales Performance  
-✔️ Sales by Product (Top Performers)  
-✔️ Category-wise Sales Distribution  
-✔️ Payment Mode Analysis (Online vs Cash)  
-✔️ Sales Type Insights (Direct / Online / Wholesale)  
-✔️ Dynamic Filters (Year, Month, Sale Type)  
+- Total Sales: **367K**  
+- Total Profit: **34K**  
+- Quantity Sold: **132 Units**  
+- Profit Margin Insights  
 
 ---
 
 ## 🧠 Insights Generated
 
-🔹 Online vs Cash contribution comparison  
-🔹 High-performing categories (Personal Care, Household)  
-🔹 Consistent monthly growth trend  
-🔹 Identification of peak sales days  
+- Identified top-performing products and categories  
+- Compared different payment modes  
+- Analyzed monthly and daily sales trends  
+- Discovered peak sales periods  
+- Improved data-driven decision-making  
 
 ---
 
 ## 🛠️ Tech Stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=powerbi,excel" />
-</p>
+- Power BI  
+- Microsoft Excel  
 
 
----
-
-## 🔗 Connect With Me
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/deepakchy1710/">
-    <img src="https://img.shields.io/badge/LinkedIn-Deepak%20Choudhury-blue?style=for-the-badge&logo=linkedin" />
-  </a>
-</p>
-
----
-
-## 🏆 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=deepakchy920&show_icons=true&theme=tokyonight" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=deepakchy920&theme=tokyonight" />
-</p>
 
 ---
 
 ## 💡 Learning Outcome
 
-✨ Improved Data Visualization Skills  
-✨ Strong KPI & Dashboard Design Understanding  
-✨ Enhanced Business Insight Generation  
+- Improved Data Visualization Skills  
+- Better Understanding of KPI Design  
+- Enhanced Data Storytelling Ability  
+- Hands-on Experience with Dashboard Creation  
+
+---
+
+## 🔗 Connect With Me
+
+LinkedIn: https://www.linkedin.com/in/deepakchy1710/
 
 ---
 
 ## ⭐ Support
 
-If you found this useful, give it a ⭐ and share your feedback!
+If you like this project, consider giving it a ⭐!
 
 ---
 
-<p align="center">
-  🔥 <b>"Transforming Data into Actionable Insights"</b>
-</p>
-
+### 🔥 Tagline
+**Transforming Data into Actionable Insights**
 ---
 
 ## 📂 Project Structure
